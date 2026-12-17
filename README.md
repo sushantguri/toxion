@@ -179,10 +179,6 @@ Tanimoto similarity to the nearest training molecule with a low-confidence flag.
 
 Exit codes for the one-shot form: 0 ok, 1 name not resolved, 2 no real-data model, 3 other error.
 
-### Name resolution
-IUPAC names (and common synonyms) are resolved through PubChem PUG REST using the standard library only. Tests
-never touch the network. PubChem renamed its SMILES properties, so the resolver tries several names in turn.
-
 ### Unseen molecules and retraining
 Copy `.env.example` to `.env` and set `DATABASE_URL` (Neon Postgres). Without it the probe still works but stores
 nothing. A molecule is "new" if its canonical SMILES is neither in the Tox21 data nor already in the database.
